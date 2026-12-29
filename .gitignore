@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.idea/
+*.jks
+*.keystore
+build-logs/
+.build-tools/
+outputs/
+Claude outputs/

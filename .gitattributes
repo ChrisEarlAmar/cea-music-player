@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Binary fixtures and jars must never be line-ending converted.
+*.mp3 binary
+*.jpg binary
+*.jar binary
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
